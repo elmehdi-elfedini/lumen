@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="346" viewBox="0 0 1100 346" role="img" aria-labelledby="title desc">
+  <title id="title">An afternoon with Lumen</title>
+  <desc id="desc">An illustrated example of a 25-minute focus timer, a Markdown checklist and a focus completion card.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4">
+      <stop stop-color="#19182c"/><stop offset=".6" stop-color="#242039"/><stop offset="1" stop-color="#383053"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffad6"/><stop offset="1" stop-color="#ffac70"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="1" y2="0">
+      <stop stop-color="#25213e"/><stop offset="1" stop-color="#70537d"/>
+    </linearGradient>
+    <path id="star" d="M0-6 1.4-1.4 6 0 1.4 1.4 0 6-1.4 1.4-6 0-1.4-1.4Z"/>
+    <clipPath id="edge"><rect x="744" y="81" width="330" height="233" rx="22"/></clipPath>
+  </defs>
+  <rect width="1100" height="346" rx="28" fill="url(#night)"/>
+  <g font-family="Inter, -apple-system, Arial, sans-serif" fill="#fcfbff">
+    <g font-size="16" font-weight="600" fill="#d8cff7">
+      <text x="38" y="52">01  ·  Set a timer</text>
+      <text x="397" y="52">02  ·  Capture an idea</text>
+      <text x="756" y="52">03  ·  Take a break</text>
+    </g>
+    <g fill="#171627" stroke="#ffffff" stroke-opacity=".15">
+      <rect x="26" y="81" width="330" height="233" rx="22"/>
+      <rect x="385" y="81" width="330" height="233" rx="22"/>
+      <rect x="744" y="81" width="330" height="233" rx="22" fill="url(#dusk)"/>
+    </g>
+    <text x="50" y="124" font-size="18" font-weight="600">Focus · 25 min</text>
+    <text x="50" y="190" font-size="51" font-weight="600" letter-spacing="-2">10:00</text>
+    <circle cx="306" cy="172" r="22" fill="#c6baff"/>
+    <path d="M302 164v16m8-16v16" stroke="#241c42" stroke-width="4" stroke-linecap="round"/>
+    <g stroke-width="14" stroke-dasharray="5 3">
+      <path d="M50 231H282" stroke="#403b58"/>
+      <path d="M50 231H189" stroke="#c6baff"/>
+    </g>
+    <text x="329" y="237" text-anchor="end" font-size="16" fill="#d0c3ff">60%</text>
+    <text x="50" y="281" font-size="15" fill="#c8c1dc">Ends at 3:25 PM</text>
+    <text x="409" y="124" font-size="18" font-weight="600">Notes</text>
+    <text x="409" y="172" font-size="24" font-weight="600">Demo ideas</text>
+    <rect x="409" y="196" width="16" height="16" rx="4" fill="#c6baff"/>
+    <path d="m413 204 3 3 5-6" fill="none" stroke="#231c3c" stroke-width="2"/>
+    <rect x="409" y="229" width="16" height="16" rx="4" fill="none" stroke="#cdc2ff"/>
+    <text x="437" y="210" font-size="17" fill="#c0b9d0" text-decoration="line-through">Pick a mascot</text>
+    <text x="437" y="243" font-size="17">Record a bicycle ride</text>
+    <text x="409" y="281" font-size="15" fill="#c8c1dc">Saved · .md</text>
+    <g clip-path="url(#edge)">
+      <circle cx="1018" cy="196" r="72" fill="#ffb57c" opacity=".1"/>
+      <circle cx="1018" cy="196" r="51" fill="#ffb57c" opacity=".15"/>
+      <circle cx="1018" cy="196" r="34" fill="url(#sun)"/>
+      <g fill="#fffad6">
+        <use href="#star" x="951" y="161"/><use href="#star" x="1041" y="117"/><use href="#star" x="990" y="141"/>
+      </g>
+      <path d="M873 314 983 222 1003 245 1054 192 1100 239V329Z" fill="#b7a2ee"/>
+      <path d="m1035 212 19-20 20 20-17-8-5 6-3-6Z"/>
+      <path d="M874 322 974 249 1015 269 1079 232V326Z" fill="#64558b"/>
+      <path d="M856 314Q980 304 1076 255V318Z" fill="#282440"/>
+    </g>
+    <text x="768" y="128" font-size="23" font-weight="600">Focus complete</text>
+    <g font-size="14" fill="#ebe6ff"><text x="768" y="170">Session</text><text x="854" y="170">Today</text></g>
+    <g font-size="18" font-weight="600"><text x="768" y="197">25 min</text><text x="854" y="197">50 min</text></g>
+    <rect x="768" y="245" width="119" height="43" rx="13" fill="#ffda92"/>
+    <text x="827" y="272" text-anchor="middle" fill="#191526" font-size="16" font-weight="600">Take 5 min</text>
+  </g>
+</svg>
