@@ -6,14 +6,32 @@
   <p><strong>A little company for your desktop.</strong></p>
   <p>Start a focus session, jot down a thought, or run a local script.<br>
   When the work is done, your 3D companion might cycle across the screen.</p>
-  <p><a href="#quick-start">Quick start</a> · <a href="#meet-the-cast">Meet the cast</a> · <a href="#a-working-session">Focus and notes</a> · <a href="#local-skills">Local skills</a> · <a href="#development">Development</a></p>
+  <p><a href="#demo">Demo</a> · <a href="#quick-start">Quick start</a> · <a href="#meet-the-cast">Meet the cast</a> · <a href="#a-working-session">Focus and notes</a> · <a href="#local-skills">Local skills</a> · <a href="#development">Development</a></p>
 </div>
 
 Lumen floats above your windows in a transparent desktop overlay. Drag the mascot to a free corner, click it to open the command panel, and keep working through the empty space around it. You can turn **Always on top** off in Settings or from the tray.
 
-A typical afternoon might start with `Focus for 25 minutes`. Halfway through, type `Note: Record a bicycle ride for the demo`. Lumen taps along on a miniature keyboard while you write. When time is up, a melody and a little dance mark the finish.
+## Demo
 
-![Illustration of Lumen’s focus timer, Markdown checklist and focus completion card](docs/images/workflow.svg)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/elmehdi-elfedini/lumen/main/docs/demo/lumen.mp4">
+    <img src="docs/demo/preview.gif" width="720" alt="Lumen gets an idea, Pip types a note, Lumen puts on headphones, Sprout goes cycling, two friends visit and Lumen takes a shot at goal">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://raw.githubusercontent.com/elmehdi-elfedini/lumen/main/docs/demo/lumen.mp4">Watch or download the full demo</a></strong> · 46 seconds · 720p · Silent
+</p>
+
+The tour uses Lumen’s 3D models and animation code, with illustrated interface panels and shortened activity timings. The [MP4](docs/demo/lumen.mp4) includes chapters for players that support them.
+
+| Time | Work and music | Time | Desktop breaks |
+| --- | --- | --- | --- |
+| 00:00 | Lumen gets an idea | 00:22 | Jelly dances |
+| 00:04 | Pip types a Markdown checklist | 00:25 | Sprout rides across the desktop |
+| 00:09 | A focus timer ends with confetti | 00:30 | Boba wipes the glass and sweeps |
+| 00:14 | Find and approve a local skill | 00:35 | Two friends surprise Lumen |
+| 00:18 | Lumen puts on headphones | 00:41 | Lumen scores a goal |
 
 ## Quick start
 
@@ -65,7 +83,7 @@ Choose **Settings → Mascot** or select **Surprise me** to try another characte
   </tr>
 </table>
 
-*Portraits rendered from the project’s Three.js models with offline lighting. The panel artwork above illustrates an example session.*
+*Portraits rendered from the project’s Three.js models with offline lighting. The panel artwork below illustrates an example session.*
 
 Six themes change the controls, focus meter and skill completion cards. Pick **Aurora**, **Sunset**, **Mint**, **Lagoon**, **Rose** or **Dusk**. The macOS Dock icon stays Lumen.
 
@@ -84,6 +102,10 @@ After ten quiet seconds, Lumen ponders an idea. At fifteen seconds the unused ho
 **Idle movement** controls automatic rides and cleaning. Friend visits and football have independent switches. Click Lumen to interrupt. Reduce Motion pauses desktop travel, football and visits.
 
 ## A working session
+
+A typical afternoon might start with `Focus for 25 minutes`. Halfway through, type `Note: Record a bicycle ride for the demo`. Lumen taps along on a miniature keyboard while you write. When time is up, a melody and a little dance mark the finish.
+
+![Illustration of Lumen’s focus timer, Markdown checklist and focus completion card](docs/images/workflow.svg)
 
 ### Focus
 
