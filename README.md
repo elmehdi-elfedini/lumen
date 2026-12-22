@@ -15,7 +15,7 @@ Lumen floats above your windows in a transparent desktop overlay. Drag the masco
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/elmehdi-elfedini/lumen/main/docs/demo/lumen.mp4">
-    <img src="docs/demo/preview.gif" width="720" alt="Lumen gets an idea, Pip types a note, Lumen puts on headphones, Sprout goes cycling, two friends visit and Lumen takes a shot at goal">
+    <img src="docs/demo/preview.gif" width="720" alt="Ten modes in motion: thinking, Markdown notes, focus, local skills, headphones, dancing, cycling, wiping glass and sweeping, friend visits, and football">
   </a>
 </p>
 
@@ -23,7 +23,7 @@ Lumen floats above your windows in a transparent desktop overlay. Drag the masco
   <strong><a href="https://raw.githubusercontent.com/elmehdi-elfedini/lumen/main/docs/demo/lumen.mp4">Watch or download the full demo</a></strong> · 46 seconds · 720p · Silent
 </p>
 
-The tour uses Lumen’s 3D models and animation code, with illustrated interface panels and shortened activity timings. The [MP4](docs/demo/lumen.mp4) includes chapters for players that support them.
+The preview loops through all ten chapters. The full tour uses Lumen’s 3D models and animation code, with illustrated interface panels and shortened activity timings. The [MP4](docs/demo/lumen.mp4) includes chapters for players that support them.
 
 | Time | Work and music | Time | Desktop breaks |
 | --- | --- | --- | --- |
